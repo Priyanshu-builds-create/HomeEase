@@ -1,0 +1,2 @@
+# HomeEase Controllers
+This directory will contain route controller logic (auth, services, bookings, workers, admin).
